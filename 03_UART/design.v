@@ -11,5 +11,5 @@ always @(posedge clk) begin
     count <= count+1;
     if(count==9) begin busy<=0; tx<=1; end
   end
-end
+end 
 endmodule
